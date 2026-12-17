@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sin Límites | Agencia de Viajes Incluyente y Accesible</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Estilos Propios -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- HEADER / NAVEGACIÓN -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo">
+                <div class="logo-badge">
+                    <i class="fa-solid fa-compass"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">Sin Límites</span>
+                    <span class="logo-sub">Agencia de Viajes</span>
+                </div>
+            </a>
+
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                    <li><a href="#servicios" class="nav-link">Tours y Servicios</a></li>
+                    <li><a href="#galeria" class="nav-link">Galería</a></li>
+                    <li><a href="#cotizacion" class="nav-link">Cotización</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+                <a href="#cotizacion" class="btn btn-primary nav-cta">Reserva Ahora</a>
+            </nav>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-badge"><i class="fa-solid fa-heart"></i> Turismo Accesible, Incluyente y Humano</span>
+            <h1 class="hero-title">Los mejores viajes son aquellos donde <span>nadie se queda fuera</span></h1>
+            <p class="hero-subtitle">Descubre pueblos mágicos, playas, estados, santuarios naturales y recorridos
+                guiados en todo México diseñados para vivirse sin barreras.</p>
+            <div class="hero-actions">
+                <a href="#servicios" class="btn btn-primary btn-lg">Explorar Tours <i
+                        class="fa-solid fa-arrow-right"></i></a>
+                <a href="#cotizacion" class="btn btn-outline btn-lg">Solicitar Cotización</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">+170</span>
+                    <span class="stat-label">Experiencias Compartidas</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">+850</span>
+                    <span class="stat-label">Viajerxs en Comunidad</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Viajes Incluyentes</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOSOTROS / FILOSOFÍA -->
+    <section class="section about" id="nosotros">
+        <div class="container about-grid">
+            <div class="about-images">
+                <div class="about-img-main">
+                    <img src="https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=900&q=80"
+                        alt="Viajeros en México">
+                </div>
+                <div class="about-img-secondary">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80"
+                        alt="Playa mexicana">
+                </div>
+                <div class="about-floating-card">
+                    <i class="fa-solid fa-universal-access"></i>
+                    <div>
+                        <h4>Turismo Humano</h4>
+                        <p>Acompañamiento cercano y adaptado</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <span class="section-tag">Sobre Nosotros</span>
+                <h2 class="section-title">En Sin Límites creemos en un turismo diferente</h2>
+                <p class="about-text">
+                    Somos una agencia de viajes dedicada a crear experiencias memorables a lo largo de México. Nuestro
+                    compromiso es claro: ofrecer un turismo <strong>accesible, incluyente y humano</strong>, donde cada
+                    persona, sin importar su ritmo o necesidades, pueda disfrutar de paisajes increíbles, pueblos llenos
+                    de historia, playas y aventuras de naturaleza.
+                </p>
+
+                <div class="features-list">
+                    <div class="feature-item">
+                        <div class="feature-icon icon-blue"><i class="fa-solid fa-person-hiking"></i></div>
+                        <div>
+                            <h4>Guías Capacitados</h4>
+                            <p>Acompañamiento profesional y cálido durante todo tu recorrido para que solo te preocupes
+                                por disfrutar.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon icon-orange"><i class="fa-solid fa-wallet"></i></div>
+                        <div>
+                            <h4>Métodos de Pago Flexibles</h4>
+                            <p>Opciones accesibles de apartado y liquidación para que planear tu próximo viaje sea más
+                                sencillo.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon icon-brown"><i class="fa-solid fa-people-group"></i></div>
+                        <div>
+                            <h4>Comunidad Viajera</h4>
+                            <p>Grupos con excelente ambiente, respeto e inclusión para viajar solo, en pareja, con
+                                amigos o en familia.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS Y TOURS DESTACADOS -->
+    <section class="section services" id="servicios">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Nuestros Tours y Servicios</span>
+                <h2 class="section-title">Experiencias diseñadas para conectar con México</h2>
+                <p class="section-desc">Desde escapadas de fin de semana hasta recorridos por estados, playas y pueblos
+                    mágicos.</p>
+            </div>
+
+            <!-- Categorías de Servicios -->
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=800&q=80"
+                            alt="Santuario de la Mariposa Monarca">
+                        <span class="service-badge badge-orange">Temporada</span>
+                    </div>
+                    <div class="service-body">
+                        <span class="service-meta"><i class="fa-solid fa-location-dot"></i> Michoacán y Estado de
+                            México</span>
+                        <h3>Santuario Mariposa Monarca y El Oro</h3>
+                        <p>Vive la magia del avistamiento de la mariposa monarca en los bosques de oyamel y recorre el
+                            encantador pueblo mágico de El Oro Navideño.</p>
+                        <div class="service-footer">
+                            <span class="service-tag">Incluye transporte y guía</span>
+                            <a href="#cotizacion" class="service-link">Cotizar <i
+                                    class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=800&q=80"
+                            alt="Vía Ferrata y Mineral del Chico">
+                        <span class="service-badge badge-blue">Aventura</span>
+                    </div>
+                    <div class="service-body">
+                        <span class="service-meta"><i class="fa-solid fa-location-dot"></i> Hidalgo</span>
+                        <h3>Vía Ferrata y Mineral del Chico</h3>
+                        <p>Una combinación perfecta entre adrenalina en las alturas y la tranquilidad de los bosques y
+                            callejones coloniales de Mineral del Chico.</p>
+                        <div class="service-footer">
+                            <span class="service-tag">Desde $2,375 MXN*</span>
+                            <a href="#cotizacion" class="service-link">Cotizar <i
+                                    class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80"
+                            alt="Playas de México">
+                        <span class="service-badge badge-brown">Descanso</span>
+                    </div>
+                    <div class="service-body">
+                        <span class="service-meta"><i class="fa-solid fa-location-dot"></i> Costas y Playas</span>
+                        <h3>Escapadas a Playas y Sol</h3>
+                        <p>Viajes planeados con hospedaje cómodo, accesos pensados para todos y tiempo libre para
+                            disfrutar del mar, la arena y la gastronomía local.</p>
+                        <div class="service-footer">
+                            <span class="service-tag">Grupos y privados</span>
+                            <a href="#cotizacion" class="service-link">Cotizar <i
+                                    class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?auto=format&fit=crop&w=800&q=80"
+                            alt="Pueblos Mágicos de México">
+                        <span class="service-badge badge-dark">Cultura</span>
+                    </div>
+                    <div class="service-body">
+                        <span class="service-meta"><i class="fa-solid fa-location-dot"></i> Varios Estados</span>
+                        <h3>Rutas por Pueblos Mágicos</h3>
+                        <p>Recorridos culturales, arquitectura colonial, gastronomía tradicional y artesanías en los
+                            destinos más emblemáticos de cada estado.</p>
+                        <div class="service-footer">
+                            <span class="service-tag">Itinerarios sin prisas</span>
+                            <a href="#cotizacion" class="service-link">Cotizar <i
+                                    class="fa-solid fa-chevron-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bloques adicionales de servicios -->
+            <div class="extra-services">
+                <div class="extra-card">
+                    <i class="fa-solid fa-bus"></i>
+                    <h4>Transporte Turístico</h4>
+                    <p>Unidades cómodas y seguras para salidas grupales y traslados.</p>
+                </div>
+                <div class="extra-card">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <h4>Calendario Mensual</h4>
+                    <p>Salidas programadas todo el año en distintas temporadas.</p>
+                </div>
+                <div class="extra-card">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <h4>Tours Personalizados</h4>
+                    <p>Diseñamos rutas a la medida para familias o grupos privados.</p>
+                </div>
+                <div class="extra-card">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                    <h4>Atención Incluyente</h4>
+                    <p>Asesoría previa sobre accesibilidad y ritmo de cada destino.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERÍA DE IMÁGENES -->
+    <section class="section gallery" id="galeria">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Galería Viajera</span>
+                <h2 class="section-title">Paisajes, estados y momentos que te esperan</h2>
+                <p class="section-desc">Explora un poco de la magia natural, cultural y costera que puedes vivir con
+                    nosotros.</p>
+            </div>
+
+            <!-- Filtros interactivos -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="naturaleza">Naturaleza</button>
+                <button class="filter-btn" data-filter="pueblos">Pueblos</button>
+                <button class="filter-btn" data-filter="playas">Playas</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="naturaleza">
+                    <img src="https://images.unsplash.com/photo-1570745859748-6ba2014423eb?auto=format&fit=crop&w=800&q=80"
+                        alt="Mariposas Monarca">
+                    <div class="gallery-overlay">
+                        <span>Naturaleza</span>
+                        <h4>Temporada Monarca</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="pueblos">
+                    <img src="https://images.unsplash.com/photo-1568402102990-bc541580b59f?auto=format&fit=crop&w=800&q=80"
+                        alt="Calles coloniales de México">
+                    <div class="gallery-overlay">
+                        <span>Pueblos</span>
+                        <h4>Arquitectura y Color</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="playas">
+                    <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=800&q=80"
+                        alt="Playa paradisiaca">
+                    <div class="gallery-overlay">
+                        <span>Playas</span>
+                        <h4>Atardeceres en la Costa</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="naturaleza">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80"
+                        alt="Montañas y bosques">
+                    <div class="gallery-overlay">
+                        <span>Naturaleza</span>
+                        <h4>Rutas de Montaña</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="pueblos">
+                    <img src="https://images.unsplash.com/photo-1585464231875-d9ef1f5ad396?auto=format&fit=crop&w=800&q=80"
+                        alt="Pueblo mágico iluminado">
+                    <div class="gallery-overlay">
+                        <span>Pueblos</span>
+                        <h4>Tradiciones Vivas</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="playas">
+                    <img src="https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?auto=format&fit=crop&w=800&q=80"
+                        alt="Mar turquesa">
+                    <div class="gallery-overlay">
+                        <span>Playas</span>
+                        <h4>Aguas Cristalinas</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COTIZACIÓN -->
+    <section class="section quote" id="cotizacion">
+        <div class="container quote-container">
+            <div class="quote-info">
+                <span class="section-tag tag-light">Cotiza tu Viaje</span>
+                <h2 class="section-title text-white">Planeemos juntos tu próxima aventura sin límites</h2>
+                <p class="text-cream">
+                    Cuéntanos a qué destino te gustaría ir, cuántas personas viajan y si requieres algún apoyo o
+                    consideración de accesibilidad. Nuestro equipo te responderá con una propuesta clara y adaptada a
+                    ti.
+                </p>
+                <div class="quote-highlights">
+                    <div class="qh-item"><i class="fa-solid fa-check"></i> Sin costos ocultos</div>
+                    <div class="qh-item"><i class="fa-solid fa-check"></i> Planes de pago accesibles</div>
+                    <div class="qh-item"><i class="fa-solid fa-check"></i> Asesoría personalizada por guías</div>
+                </div>
+            </div>
+
+            <form class="quote-form" id="quote-form">
+                <h3>Solicitud de Cotización</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo *</label>
+                        <input type="text" id="nombre" placeholder="Ej. Ana López" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono / WhatsApp *</label>
+                        <input type="tel" id="telefono" placeholder="Ej. 55 1234 5678" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="destino">Destino o tour de interés *</label>
+                        <select id="destino" required>
+                            <option value="" disabled selected>Selecciona una opción</option>
+                            <option value="Santuario Mariposa Monarca y El Oro">Santuario Mariposa Monarca y El Oro
+                            </option>
+                            <option value="Vía Ferrata y Mineral del Chico">Vía Ferrata y Mineral del Chico</option>
+                            <option value="Playas de México">Playas de México</option>
+                            <option value="Pueblos Mágicos">Rutas por Pueblos Mágicos</option>
+                            <option value="Viaje Privado / Personalizado">Viaje Privado / Personalizado</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="personas">Número de viajerxs *</label>
+                        <input type="number" id="personas" min="1" value="2" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="fecha">Fecha aproximada de viaje</label>
+                    <input type="date" id="fecha">
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Comentarios o necesidades de accesibilidad</label>
+                    <textarea id="mensaje" rows="3"
+                        placeholder="Cuéntanos si viajan niños, adultos mayores o si requieren alguna adaptación especial..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Enviar Cotización <i
+                        class="fa-solid fa-paper-plane"></i></button>
+                <p class="form-note" id="form-feedback"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- CONTACTO Y REDES SOCIALES -->
+    <section class="section contact" id="contacto">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Contáctanos</span>
+                <h2 class="section-title">Síguenos y forma parte de nuestra comunidad</h2>
+                <p class="section-desc">Entérate de nuestro calendario mensual, nuevos tours, tips de viaje y
+                    disponibilidad de lugares.</p>
+            </div>
+
+            <div class="contact-cards">
+                <a href="https://www.instagram.com/sinlimitesmx_/" target="_blank" rel="noopener noreferrer"
+                    class="contact-card">
+                    <div class="contact-icon ig"><i class="fa-brands fa-instagram"></i></div>
+                    <h3>Instagram</h3>
+                    <p>@sinlimitesmx_</p>
+                    <span class="contact-action">Ver perfil <i
+                            class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </a>
+
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <div class="contact-icon fb"><i class="fa-brands fa-facebook-f"></i></div>
+                    <h3>Facebook</h3>
+                    <p>Sin Límites</p>
+                    <span class="contact-action">Visitar página <i
+                            class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </a>
+
+                <div class="contact-card">
+                    <div class="contact-icon wa"><i class="fa-solid fa-comments"></i></div>
+                    <h3>Atención Directa</h3>
+                    <p>Envíanos un mensaje por Instagram o usa el formulario de cotización</p>
+                    <a href="#cotizacion" class="contact-action">Cotizar ahora <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo logo-footer">
+                    <div class="logo-badge">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-title">Sin Límites</span>
+                        <span class="logo-sub">Agencia de Viajes</span>
+                    </div>
+                </div>
+                <p>Turismo accesible, incluyente y humano. Porque los mejores viajes son aquellos donde nadie se queda
+                    fuera.</p>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/sinlimitesmx_/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Sobre Nosotros</a></li>
+                    <li><a href="#servicios">Tours y Servicios</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#cotizacion">Cotización</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Experiencias</h4>
+                <ul>
+                    <li><a href="#servicios">Santuario Mariposa Monarca</a></li>
+                    <li><a href="#servicios">Vía Ferrata y Mineral del Chico</a></li>
+                    <li><a href="#servicios">Pueblos Mágicos</a></li>
+                    <li><a href="#servicios">Escapadas a Playas</a></li>
+                    <li><a href="#cotizacion">Tours Personalizados</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; <span id="current-year"></span> Sin Límites | Agencia de viajes. Todos los derechos
+                    reservados.</p>
+                <p class="footer-note">Hecho para viajerxs sin límites.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX PARA LA GALERÍA -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar imagen">&times;</button>
+        <img src="" alt="Vista ampliada" id="lightbox-img">
+        <p id="lightbox-caption"></p>
+    </div>
+
+    <!-- Script Propio -->
+    <script src="script.js"></script>
+</body>
+
+</html>
